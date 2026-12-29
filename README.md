@@ -52,11 +52,17 @@ data-pilot/
 
 ### Painel de Vendas
 
-[INSERIR]
+<img width="1388" height="581" alt="Painel de vendas part 1" src="https://github.com/user-attachments/assets/87530d8a-e329-4461-bc7e-39c2a1020ebb" />
+
+<img width="1035" height="533" alt="Painel de vendas part 2" src="https://github.com/user-attachments/assets/0385397b-b4a4-4970-a9d7-49da0afd2cd8" />
+
+<img width="1032" height="492" alt="Painel de vendas part 3" src="https://github.com/user-attachments/assets/0466ae65-def5-4e7a-8088-6d7d5b0c94af" />
 
 ### Chat com os dados
 
-[INSERIR]
+<img width="1388" height="734" alt="Chat com dados part 1" src="https://github.com/user-attachments/assets/223eed5d-24a7-4044-af42-3bd0918857f0" />
+
+<img width="1055" height="447" alt="Chat com dados part 2" src="https://github.com/user-attachments/assets/877aff6b-c5f1-4c30-bc70-a6d825843203" />
 
 ## Ferramentas
 
