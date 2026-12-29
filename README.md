@@ -97,6 +97,6 @@ As perguntas devem remeter os dados presentes nas ferramentas e gráficos para e
 - [Pandas](https://pandas.pydata.org/docs/)
 - [Plotly Express](https://plotly.com/python/plotly-express/)
 - [Streamlit](https://docs.streamlit.io/)
-- [Python-dotoenv](https://pypi.org/project/python-dotenv/)
+- [python-dotoenv](https://pypi.org/project/python-dotenv/)
 - [OpenAI Python SDK](https://github.com/openai/openai-python)
 - [OpenRouter — Free Models Router](https://openrouter.ai/openrouter/free)
