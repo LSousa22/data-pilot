@@ -1,0 +1,96 @@
+# DataPilot
+
+Aplicação de um painel interativo de vendas em Python com agente de IA conectado via OpenRouter. Primeiramente, ele organiza e prepara os dados, após isso usa de métricas variadas para gerar diferentes resultados e por meio do agente permite consultar os resultados que foram obtidos.
+
+> O projeto utiliza uma base de dados de vendas fictícias destinada para fins de estudo e aprendizado.
+
+## Estrutura do projeto
+
+```text
+data-pilot/
+├── data/
+│   ├── raw/sales.csv          # Dados originais
+│   └── processed/sales_clean.csv  # Dados limpos
+├── src/
+│   ├── analise.py             # ETL e funções de métricas
+│   └── agente.py              # OpenRouter e definição das ferramentas
+├── app.py                     # Interface Streamlit (Painel + Chat)
+├── .env.example               # Modelo das variáveis de ambiente
+├── .gitignore
+├── requirements.txt
+└── README.md
+```
+
+## Como executar
+
+1. Crie e ative o ambiente virtual:
+   ```powershell
+   python -m venv .venv
+   .\.venv\Scripts\Activate.ps1
+   ```
+2. Instale as dependências:
+   ```powershell
+   pip install -r requirements.txt
+   ```
+3. Configure as variáveis de ambiente:
+   - Copie `.env.example` para `.env`.
+   - Adicione sua chave gratuita do [OpenRouter](https://openrouter.ai/keys):
+     ```text
+     OPENROUTER_API_KEY=sua_chave_aqui
+     OPENROUTER_MODEL=openrouter/free
+     ```
+4. Gere os dados limpos:
+   ```powershell
+   python src/analise.py
+   ```
+5. Execute a aplicação:
+   ```powershell
+   python -m streamlit run app.py --server.address 127.0.0.1
+   ```
+
+## Imagens do projeto
+
+### Painel de Vendas
+
+[INSERIR]
+
+### Chat com os dados
+
+[INSERIR]
+
+## Ferramentas
+
+O agente recebe as funções criadas (ferramentas) e quando uma pergunta é realizada solicita-se a execução de uma dessas funções para retornar o resultado esperado.
+
+| Ferramenta | Retorno |
+| --- | --- |
+| `receita_total` | Total de receita gerada somando todos os pedidos concluídos. |
+| `total_pedidos` | Quantidade de pedidos únicos concluídos. |
+| `ticket_medio` | Valor médio que cada compra gera para o estabelecimento. |
+| `clientes_unicos` | Quantidade de clientes únicos com pedidos concluídos. |
+| `taxa_cancelamento` | Percentual de pedidos cancelados. |
+| `receita_por_mes` | Receita total por mês em reais. |
+| `receita_media_por_cliente` | Receita média por clientes em reais. |
+| `top_cidades` | As 5 cidades que mais geram receita. |
+
+As perguntas devem remeter os dados presentes nas ferramentas e gráficos para evitar erros.
+
+## Melhorias
+
+- Nova métrica **`receita_media_por_cliente`**, exibida no painel e disponível como ferramenta no chat.
+- Novo gráfico de barras **`top_cidades`** no painel e ferramenta correspondente no chat.
+
+## Observações
+
+- Os modelos gratuitos possuem limites de tokens e disponibilidade indefinida dependendo da data de uso. O tempo de resposta também pode variar em relação a qualidade e o tempo.
+- As conclusões retornadas pelo modelo devem ser verificadas com os dados utilizados.
+
+## Tecnologias 
+
+- [Python](https://docs.python.org/3/)
+- [Pandas](https://pandas.pydata.org/docs/)
+- [Plotly Express](https://plotly.com/python/plotly-express/)
+- [Streamlit](https://docs.streamlit.io/)
+- [Python-dotoenv](https://pypi.org/project/python-dotenv/)
+- [OpenAI Python SDK](https://github.com/openai/openai-python)
+- [OpenRouter — Free Models Router](https://openrouter.ai/openrouter/free)
